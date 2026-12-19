@@ -1,0 +1,12 @@
+version : 2
+
+models :
+  - name: stg_orders
+    description: "Grain : 1 Row per order"
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order."
+        data_tests:
+          - not_null
+          - unique
+      

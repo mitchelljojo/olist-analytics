@@ -1,0 +1,11 @@
+version : 2
+
+models :
+  - name: int_order_latest_review
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order."
+        data_tests:
+          - not_null
+          - unique
+  

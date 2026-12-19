@@ -1,0 +1,15 @@
+version : 2
+
+models :
+  - name: stg_customers
+    description: "One row per customer_id. Olist creates a new one for every order."
+    columns:
+      - name: customer_id
+        description: "Unique identifier for each customer."
+        data_tests:
+          - not_null
+          - unique
+      - name: customer_unique_id
+        description: "Unique identifier for each customer across multiple orders."
+        data_tests:
+          - not_null

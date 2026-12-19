@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Dimensional table for customers"
+    columns:
+      - name: customer_unique_id
+        description: "Unique identifier for each customer"
+        data_tests:
+          - not_null
+          - unique
+      
