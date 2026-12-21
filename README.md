@@ -26,7 +26,7 @@ Raw CSV files → staging → intermediate → marts, with dbt and DuckDB.
 
 - `fct_orders`: one row per order
 - `dim_customers`: one row per real customer
-- 11 tests check for duplicate and missing IDs
+- 15 tests check for duplicate and missing IDs
 
 ## Choices I made
 
